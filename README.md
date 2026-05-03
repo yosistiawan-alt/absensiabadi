@@ -1,0 +1,2 @@
+# absensiabadi
+absen abadi plastik
